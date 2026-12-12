@@ -1,0 +1,12 @@
+# Секрети Streamlit і змінні середовища
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Системні файли
+.DS_Store
